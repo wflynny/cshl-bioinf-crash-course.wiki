@@ -4,6 +4,14 @@
 
 This is a prelude for the [analysis portions of the course led by the Navin Lab](https://github.com/navinlabcode/CSHL_workshops/wiki). 
 
+## Learning Objectives
+
+This short module is aimed to introduce you to high-performance computing (HPC) environments, the computing terminal, and necessary tools for later in the workshop (e.g. R).  Some simple takeaways will be:
+- Ability to navigate directory trees and edit files via the command line.
+- Submit remote computing jobs to an HPC job scheduler
+- Understand CSHL computing environment
+- Load RStudio, manipulate dataframes in R
+
 ## Agenda
 
 | Day | Session | Module | Description |
@@ -30,10 +38,22 @@ This is a prelude for the [analysis portions of the course led by the Navin Lab]
 | July 2 | PM | 03 | Plotting with ggplot |
 | July 2 | PM | 04 | Final Exam |
 
+[Click here for the start of Day 1](1.0-Prerequisite-Installs.md)
+
+[Click here for the start of Day 2]()
+
+- Software Installs
+- Introduction to HPC
+- Introduction Terminal
+
 ## Instructors
 
 - Felipe Segato Dezem, St. Jude Children's Research Hospital
 - Bill Flynn, The Jackson Laboratory
 
+## Additional Learning Resources
 
+- HPC
+- Terminal
+- R
 
