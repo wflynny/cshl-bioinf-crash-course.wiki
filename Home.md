@@ -16,14 +16,13 @@ This short module is aimed to introduce you to high-performance computing (HPC) 
 
 | Day | Session | Module | Description |
 |---|---|---|---|
-| July 1 | AM | 01 | Introduction to the Terminal |
-| July 1 | AM | 02 | Commandline (CLI) navigation |
-| July 1 | AM | 03 | Finding help on the CLI |
-| July 1 | AM | 04 | Editing files on the CLI |
-| July 1 | AM | 05 | Scripts & executables |
-| July 1 | AM | 06 | SSH & Remote Connections |
+| July 1 | AM | 01 | Introduction to HPC |
+| July 1 | AM | 02 | Introduction to the Terminal |
+| July 1 | AM | 03 | SSH & Remote Connections |
+| July 1 | AM | 04 | Commandline (CLI) navigation |
+| July 1 | AM | 05 | Editing files on the CLI |
 | July 1 | -- | -- | Lunch |
-| July 1 | PM | 01 | Introduction to HPC |
+| July 1 | PM | 01 | Scripts & executables |
 | July 1 | PM | 02 | HPC Job Scheduler & Remote Execution |
 | July 1 | PM | 03 | Finding & Installing Tools on HPC |
 | July 1 | PM | 04 | Advanced Unix Shell: Piped toolchains |
@@ -42,9 +41,6 @@ This short module is aimed to introduce you to high-performance computing (HPC) 
 
 [Click here for the start of Day 2]()
 
-- Software Installs
-- Introduction to HPC
-- Introduction Terminal
 
 ## Instructors
 
