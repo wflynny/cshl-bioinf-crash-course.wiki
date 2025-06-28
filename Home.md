@@ -6,8 +6,14 @@ This is a prelude for the [analysis portions of the course led by the Navin Lab]
 
 ## Learning Objectives
 
-This short module is aimed to introduce you to high-performance computing (HPC) environments, the computing terminal, and necessary tools for later in the workshop (e.g. R).  Some simple takeaways will be:
-- Ability to navigate directory trees and edit files via the command line.
+This short module is aimed to introduce you to high-performance computing (HPC)
+environments, the computing terminal, and necessary tools for later in the
+workshop (e.g. R).  Importantly, this aims to be a resource you can take
+back home with your to better leverage computational resources at your home
+institution.
+
+Some simple takeaways will be:
+- Ability to navigate directory trees and edit files via the command line
 - Submit remote computing jobs to an HPC job scheduler
 - Understand CSHL computing environment
 - Load RStudio, manipulate dataframes in R
@@ -37,19 +43,28 @@ This short module is aimed to introduce you to high-performance computing (HPC) 
 | July 2 | PM | 03 | Plotting with ggplot |
 | July 2 | PM | 04 | Final Exam |
 
-[Click here for the start of Day 1](1.0-Prerequisite-Installs.md)
+[Click here for the start of Day 1](https://github.com/wflynny/cshl-bioinf-crash-course/wiki/1.0-Prerequisite-Installs)
 
 [Click here for the start of Day 2]()
 
-
 ## Instructors
 
-- Felipe Segato Dezem, St. Jude Children's Research Hospital
-- Bill Flynn, The Jackson Laboratory
+- Bill Flynn, Single Cell Biology, The Jackson Laboratory [link](https://www.jax.org/research-and-faculty/resources/scientific-research-services/single-cell-biology)
 
 ## Additional Learning Resources
 
-- HPC
-- Terminal
-- R
+See this page here for [additional resources](https://github.com/wflynny/cshl-bioinf-crash-course/wiki/0.1-Additional-Resources)
 
+## Contributing
+
+This is new additional to the CSHL Single Cell Course.  If you have feedback,
+please [create an
+issue](https://github.com/wflynny/cshl-bioinf-crash-course/issues/new) or clone
+this wiki and make a pull request!
+```{bash}
+git clone https://github.com/wflynny/cshl-bioinf-crash-course.wiki.git
+git checkout -b wiki-fix
+...
+git commit -am "Made a fix to the wiki"
+git push
+```
