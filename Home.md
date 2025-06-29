@@ -16,7 +16,7 @@ Some simple takeaways will be:
 - Ability to navigate directory trees and edit files via the command line
 - Submit remote computing jobs to an HPC job scheduler
 - Understand CSHL computing environment
-- Load RStudio, manipulate dataframes in R
+- Load RStudio, manipulate dataframes in R, 
 
 ## Agenda
 
@@ -26,26 +26,47 @@ Some simple takeaways will be:
 | July 1 | AM | 02 | Introduction to the Terminal |
 | July 1 | AM | 03 | SSH & Remote Connections |
 | July 1 | AM | 04 | Commandline (CLI) navigation |
-| July 1 | AM | 05 | Editing files on the CLI |
 | July 1 | -- | -- | Lunch |
-| July 1 | PM | 01 | Scripts & executables |
-| July 1 | PM | 02 | HPC Job Scheduler & Remote Execution |
-| July 1 | PM | 03 | Finding & Installing Tools on HPC |
-| July 1 | PM | 04 | Advanced Unix Shell: Piped toolchains |
-| July 1 | PM | 05 | Introduction to NGS File formats |
+| July 1 | PM | 05 | Editing files on the CLI |
+| July 1 | PM | 06 | Scripts & executables |
+| July 1 | PM | 07 | HPC Job Scheduler & Remote Execution |
+| July 1 | PM | 08 | Finding & Installing Tools on HPC |
+| July 1 | PM | 09 | Putting it all together |
+| July 1 | PMx2 | 10 | Overflow, Q&A, Assorted topics |
+
+### [Click here for the start of Day 1](https://github.com/wflynny/cshl-bioinf-crash-course/wiki/1.0-Prerequisite-Installs)
+
+For Day 2, we will largely focus on using R and RStudio.  There are fantastic
+resources available for this kind of course, so we will not reinvent the wheel
+and instead will utilize the [Software Carpentry Intro to
+R](https://swcarpentry.github.io/r-novice-gapminder/01-rstudio-intro.html)
+course.  By design, this course contains more content than can be learned in one
+day, so we will jump around a little.  The module IDs below correspond with the
+SWCarpentry module IDs
+
+| Day | Session | Module | Description |
 |--|--|--|--|
-| July 2 | AM | 01 | Introduction to R |
-| July 2 | AM | 02 | R, Rscript, Rstudio |
-| July 2 | AM | 03 | Package management |
+| July 2 | AM | 01 | Introduction to R & RStudio|
+| July 2 | AM | 02 | Project Management|
+| July 2 | AM | 03 | Getting help with R |
+| July 2 | AM | 03 | Data Structures |
 | July 2 | -- | -- | Lunch |
-| July 2 | PM | 01 | Dataframes |
-| July 2 | PM | 02 | dpylr |
-| July 2 | PM | 03 | Plotting with ggplot |
-| July 2 | PM | 04 | Final Exam |
+| July 2 | PM | 05 | Dataframes |
+| July 2 | PM | 06 | Subsetting Data |
+| July 2 | PM | 09 | Vectorization |
+| July 2 | PM | 12 | DataFrame manipulation with dplyr |
+| July 2 | PM | 10 | Functions |
+| July 2 | PM | 08 | Plotting with ggplot2 |
 
-[Click here for the start of Day 1](https://github.com/wflynny/cshl-bioinf-crash-course/wiki/1.0-Prerequisite-Installs)
+### [Click here for the start of Day 2](https://swcarpentry.github.io/r-novice-gapminder/01-rstudio-intro.html)
 
-[Click here for the start of Day 2]()
+## Instruction Style
+
+This course is intended to be interactive.  Each module contains a bit of
+lecture, a bit of demonstration, a bit of question and answer, and some modules
+contain exercises.  
+
+If you have any feedback to share, please share via [this anonymous form](https://forms.gle/PqHQV7nodPM4iae39).
 
 ## Instructors
 
