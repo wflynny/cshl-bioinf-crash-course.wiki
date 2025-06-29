@@ -16,7 +16,7 @@ Some simple takeaways will be:
 - Ability to navigate directory trees and edit files via the command line
 - Submit remote computing jobs to an HPC job scheduler
 - Understand CSHL computing environment
-- Load RStudio, manipulate dataframes in R, 
+- Load RStudio, manipulate dataframes in R
 
 ## Agenda
 
