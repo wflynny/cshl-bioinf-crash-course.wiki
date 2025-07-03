@@ -74,7 +74,7 @@ If you have any feedback to share, please share via [this anonymous form](https:
 
 ## Additional Learning Resources
 
-See this page here for [additional resources](https://github.com/wflynny/cshl-bioinf-crash-course/wiki/0.1-Additional-Resources)
+See this page here for [additional resources](https://github.com/wflynny/cshl-bioinf-crash-course/wiki/0.01-Additional-Resources)
 
 ## Contributing
 
