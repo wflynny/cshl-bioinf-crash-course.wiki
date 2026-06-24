@@ -23,17 +23,17 @@ Some simple takeaways will be:
 
 | Day | Session | Module | Description |
 |---|---|---|---|
-| July 1 | AM | 01 | Introduction to HPC |
-| July 1 | AM | 02 | Introduction to the Terminal |
-| July 1 | AM | 03 | SSH & Remote Connections |
-| July 1 | AM | 04 | Commandline (CLI) navigation |
-| July 1 | -- | -- | Lunch |
-| July 1 | PM | 05 | Editing files on the CLI |
-| July 1 | PM | 06 | Scripts & executables |
-| July 1 | PM | 07 | HPC Job Scheduler & Remote Execution |
-| July 1 | PM | 08 | Finding & Installing Tools on HPC |
-| July 1 | PM | 09 | Putting it all together |
-| July 1 | PMx2 | 10 | Overflow, Q&A, Assorted topics |
+| June 30 | AM | 01 | Introduction to HPC |
+| June 30 | AM | 02 | Introduction to the Terminal |
+| June 30 | AM | 03 | SSH & Remote Connections |
+| June 30 | AM | 04 | Commandline (CLI) navigation |
+| June 30 | -- | -- | Lunch |
+| June 30 | PM | 05 | Editing files on the CLI |
+| June 30 | PM | 06 | Scripts & executables |
+| June 30 | PM | 07 | HPC Job Scheduler & Remote Execution |
+| June 30 | PM | 08 | Finding & Installing Tools on HPC |
+| June 30 | PM | 09 | Putting it all together |
+| June 30 | PM | 10 | Overflow, Q&A, Assorted topics |
 
 ### [Click here for the start of Day 1](https://github.com/wflynny/cshl-bioinf-crash-course/wiki/1.0-Prerequisite-Installs)
 
@@ -47,17 +47,17 @@ SWCarpentry module IDs
 
 | Day | Session | Module | Description |
 |--|--|--|--|
-| July 2 | AM | 01 | Introduction to R & RStudio|
-| July 2 | AM | 02 | Project Management|
-| July 2 | AM | 03 | Getting help with R |
-| July 2 | AM | 03 | Data Structures |
-| July 2 | -- | -- | Lunch |
-| July 2 | PM | 05 | Dataframes |
-| July 2 | PM | 06 | Subsetting Data |
-| July 2 | PM | 09 | Vectorization |
-| July 2 | PM | 12 | DataFrame manipulation with dplyr |
-| July 2 | PM | 10 | Functions |
-| July 2 | PM | 08 | Plotting with ggplot2 |
+| July 1 | AM | 01 | Introduction to R & RStudio|
+| July 1 | AM | 02 | Project Management|
+| July 1 | AM | 03 | Getting help with R |
+| July 1 | AM | 03 | Data Structures |
+| July 1 | -- | -- | Lunch |
+| July 1 | PM | 05 | Dataframes |
+| July 1 | PM | 06 | Subsetting Data |
+| July 1 | PM | 09 | Vectorization |
+| July 1 | PM | 12 | DataFrame manipulation with dplyr |
+| July 1 | PM | 10 | Functions |
+| July 1 | PM | 08 | Plotting with ggplot2 |
 
 ### [Click here for the start of Day 2](https://swcarpentry.github.io/r-novice-gapminder/01-rstudio-intro.html)
 
