@@ -1,6 +1,6 @@
 ![](https://camo.githubusercontent.com/697d6b0b829f3f9debd7575e3e9d018294ddd5df15047a04fa9b2e9c3bf5beb2/68747470733a2f2f7777772e6373686c2e6564752f77702d636f6e74656e742f75706c6f6164732f323031382f30372f4353484c2d5374616e646172642d646973706c61792e706e67)
 
-# Welcome to the 2025 Cold Spring Harbor Single Cell Course - Bioinformatics Crash Course!
+# Welcome to the 2026 Cold Spring Harbor Single Cell Course - Bioinformatics Crash Course!
 
 This is a prelude for the [analysis portions of the course led by the Navin Lab](https://github.com/navinlabcode/CSHL_workshops/wiki). 
 
@@ -14,8 +14,9 @@ institution.
 
 Some simple takeaways will be:
 - Ability to navigate directory trees and edit files via the command line
+- Understand HPC computing environments
 - Submit remote computing jobs to an HPC job scheduler
-- Understand CSHL computing environment
+- Setup and run 10x Genomics CellRanger jobs to process single cell datasets
 - Load RStudio, manipulate dataframes in R
 
 ## Agenda
