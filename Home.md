@@ -72,10 +72,11 @@ If you have any feedback to share, please share via [this anonymous form](https:
 ## Instructors
 
 - Bill Flynn, Single Cell Biology, The Jackson Laboratory [link](https://www.jax.org/research-and-faculty/resources/scientific-research-services/single-cell-biology)
+- Elaheh Alizadeh, JAX Data Science, The Jackson Laboratory [link](https://www.jax.org/people/elaheh-alizadeh)
 
 ## Additional Learning Resources
 
-See this page here for [additional resources](https://github.com/wflynny/cshl-bioinf-crash-course/wiki/0.01-Additional-Resources)
+See this page here for [additional resources](https://github.com/wflynny/cshl-bioinf-crash-course/wiki/0.01-Additional-Resources).
 
 ## Contributing
 
