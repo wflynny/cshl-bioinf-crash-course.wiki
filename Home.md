@@ -23,19 +23,20 @@ Some simple takeaways will be:
 
 | Day | Session | Module | Description |
 |---|---|---|---|
-| June 30 | AM | 01 | Introduction to HPC |
-| June 30 | AM | 02 | Introduction to the Terminal |
-| June 30 | AM | 03 | SSH & Remote Connections |
-| June 30 | AM | 04 | Commandline (CLI) navigation |
+| June 30 | AM | 01 | From Cells to Counts (concepts; no terminal, ~60 min) |
+| June 30 | AM | 02 | Introduction to HPC |
+| June 30 | AM | 03 | Introduction to the Terminal |
+| June 30 | AM | 04 | SSH & Remote Connections |
+| June 30 | AM | 05 | Commandline (CLI) navigation |
 | June 30 | -- | -- | Lunch |
-| June 30 | PM | 05 | Editing files on the CLI |
-| June 30 | PM | 06 | Scripts & executables |
-| June 30 | PM | 07 | HPC Job Scheduler & Remote Execution |
-| June 30 | PM | 08 | Finding & Installing Tools on HPC |
-| June 30 | PM | 09 | Putting it all together |
-| June 30 | PM | 10 | Overflow, Q&A, Assorted topics |
+| June 30 | PM | 06 | Editing files on the CLI |
+| June 30 | PM | 07 | Scripts & executables |
+| June 30 | PM | 08 | HPC Job Scheduler & Remote Execution |
+| June 30 | PM | 09 | Finding & Installing Tools on HPC |
+| June 30 | PM | 10 | Putting it all together |
+| June 30 | PM | 11 | Overflow, Q&A, Assorted topics |
 
-### [Click here for the start of Day 1](https://github.com/wflynny/cshl-bioinf-crash-course/wiki/1.0-Prerequisite-Installs)
+### [Click here for the start of Day 1](https://github.com/wflynny/cshl-bioinf-crash-course/wiki/1.00-Prerequisite-Installs)
 
 For Day 2, we will largely focus on using R and RStudio.  There are fantastic
 resources available for this kind of course, so we will not reinvent the wheel
